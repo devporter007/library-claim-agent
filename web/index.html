@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Library contents claim</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <strong>Library contents claim</strong>
+  <span id="status" class="muted">idle</span>
+</header>
+<main>
+  <section id="cam">
+    <video id="video" playsinline muted autoplay></video>
+    <div id="alerts"></div>
+    <div id="controls">
+      <select id="country" title="Starting country (the agent confirms it)"></select>
+      <button id="start">Start sweep</button>
+      <button id="finish" disabled>Finish</button>
+    </div>
+    <form id="textform"><input id="text" placeholder="Type to the agent (optional)" autocomplete="off"><button>Send</button></form>
+  </section>
+  <section id="side">
+    <div id="counts"></div>
+    <div id="packet" hidden></div>
+    <h3>Inventory <span id="section" class="muted"></span></h3>
+    <ul id="books"></ul>
+    <h3>Other items</h3>
+    <ul id="items"></ul>
+    <h3>Conversation</h3>
+    <div id="transcript"></div>
+  </section>
+</main>
+<canvas id="preview" hidden></canvas>
+<canvas id="full" hidden></canvas>
+<script src="app.js"></script>
+</body>
+</html>

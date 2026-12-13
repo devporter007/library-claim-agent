@@ -1,0 +1,2 @@
+{"length_m": 0, "width_m": 0, "height_m": 0, "door_window_area_m2": 0, "shelved_wall_area_m2": 0,
+ "notes": "tape-measured; wall_area defaults to 2*(L+W)*H gross if not given"}

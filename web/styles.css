@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: #111; color: #eee; }
+header { display: flex; justify-content: space-between; padding: 8px 12px; background: #1c1c1c; }
+.muted { color: #999; font-size: 12px; }
+main { display: grid; grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr); height: calc(100vh - 38px); }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; height: auto; } #cam { height: 62vh; } }
+#cam { position: relative; background: #000; display: flex; flex-direction: column; }
+video { flex: 1; width: 100%; min-height: 0; object-fit: contain; background: #000; }
+#controls { display: flex; gap: 8px; padding: 8px; }
+#controls button, #controls select { flex: 1; padding: 12px; font-size: 16px; border-radius: 8px; border: 0; }
+#start { background: #2a7d46; color: #fff; } #finish { background: #8a3b2b; color: #fff; }
+button:disabled { opacity: .4; }
+#textform { display: flex; gap: 6px; padding: 0 8px 8px; }
+#textform input { flex: 1; padding: 8px; border-radius: 6px; border: 0; }
+#alerts { position: absolute; top: 8px; left: 8px; right: 8px; display: flex; flex-direction: column; gap: 6px; pointer-events: none; }
+.alert { background: rgba(200, 120, 20, .92); color: #fff; padding: 8px 10px; border-radius: 8px; font-size: 13px; transition: opacity .5s; }
+#side { overflow: auto; padding: 10px 12px; background: #181818; }
+#counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
+#counts div { background: #222; border-radius: 8px; padding: 6px; text-align: center; }
+#counts b { display: block; font-size: 20px; }
+h3 { margin: 14px 0 6px; font-size: 14px; }
+ul { list-style: none; padding: 0; margin: 0; max-height: 34vh; overflow: auto; }
+li { padding: 3px 0; border-bottom: 1px solid #262626; font-size: 13px; }
+.st { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+.identified { background: #3fb950; } .checking { background: #d29922; } .unidentified { background: #777; }
+#transcript p { margin: 4px 0; font-size: 13px; } #transcript .agent { color: #9ecbff; }
+#packet { background: #1f3326; padding: 10px; border-radius: 8px; }
+#packet a { color: #8fd19e; margin-right: 10px; }

@@ -1,0 +1,3 @@
+shelf,position,title,author,legible,height_cm,thickness_cm,price_replacement,price_used,price_source_url,notes
+bookcase 1 / row 1,1,The Remains of the Day,Kazuo Ishiguro,yes,19.8,1.9,9.99,4.50,https://www.ebay.co.uk/sch/i.html?_nkw=...,example row - replace
+bookcase 1 / row 1,2,,,no,,,,,,spine faded - count it but leave title blank

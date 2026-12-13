@@ -1,0 +1,746 @@
+{
+  "sweep": {
+    "id": "20261213-205303-90dd1d",
+    "captured_at": "2026-12-13T15:23:04.083136+00:00",
+    "device": "",
+    "duration_s": 0.0,
+    "country": "GB",
+    "currency": "GBP",
+    "frames_received": 1,
+    "frames_analyzed": 1,
+    "frames_rejected_quality": 0,
+    "frames_redundant": 0,
+    "frames_failed_analysis": 0,
+    "video": null,
+    "book_scale_methods_used": [
+      "format"
+    ],
+    "frames_with_book_scale": 1
+  },
+  "room": {
+    "length_m": null,
+    "width_m": null,
+    "height_m": null,
+    "floor_area_m2": null,
+    "floor_area_ft2": null,
+    "wall_area_m2": null,
+    "wall_area_ft2": null,
+    "wall_area_net_of_openings_m2": null,
+    "shelved_wall_area_m2": null,
+    "shelved_wall_area_ft2": null,
+    "scale_method": "",
+    "confidence": 0.0,
+    "shape": "unknown",
+    "notes": [
+      "no wall could be measured"
+    ],
+    "walls": [],
+    "wall_area_definition": "gross: perimeter x ceiling height, openings included; net figure subtracts doors and windows"
+  },
+  "books": [
+    {
+      "id": "B001",
+      "shelf": "unassigned",
+      "position": 1,
+      "frame_ref": "frames/00000_0000.00.jpg#t=0.00",
+      "status": "identified",
+      "title": "The Remains of the Day",
+      "author": "Kazuo Ishiguro",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": 23.1,
+      "spine_thickness_cm": 2.6,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 13.35,
+        "currency": "GBP",
+        "source": "serpapi uk: median of 11 matching new fixed-price listings (The Remains of the Day ishiguro)",
+        "url": "https://www.google.com/search?tbm=shop&q=The+Remains+of+the+Day+ishiguro&gl=uk",
+        "retrieved_at": "2026-12-13T15:23:15+00:00",
+        "n_listings": 11,
+        "range_p25_p75": [
+          9.59,
+          53.34
+        ],
+        "listing_urls": [
+          "https://www.google.com/search?ibp=oshop&q=The Remains of the Day ishiguro&prds=catalogid:5526287109632675794,productid:15843220250889861870,headlineOfferDocid:14238297251528232492,imageDocid:9607280109344860509,rds:PC_6915107299492545222|PROD_PC_6915107299492545222,gpcid:6915107299492545222,mid:576462367108815361,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Remains of the Day ishiguro&prds=catalogid:8455603262875188190,productid:4817249022113860359,headlineOfferDocid:11013375253939398997,imageDocid:5455387871744218256,rds:PC_5675327325899559763|PROD_PC_5675327325899559763,gpcid:5675327325899559763,mid:1026709,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Remains of the Day ishiguro&prds=productid:7609114400959321378,headlineOfferDocid:7609114400959321378,imageDocid:14409526257702410962,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Remains of the Day ishiguro&prds=catalogid:18029400401843978099,productid:1725029513629156637,headlineOfferDocid:17436579506086040572,imageDocid:11682164267778375667,rds:PC_11616632964437918922|PROD_PC_11616632964437918922,gpcid:11616632964437918922,mid:1026709,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Remains of the Day ishiguro&prds=catalogid:18029400401843978099,productid:1725029513629156637,headlineOfferDocid:4463711346455656393,imageDocid:11682164267778375667,rds:PC_11616632964437918922|PROD_PC_11616632964437918922,gpcid:11616632964437918922,mid:1026709,pvt:hg&hl=en&gl=uk&udm=28"
+        ],
+        "converted": false
+      },
+      "used_value": {
+        "amount": 6.16,
+        "currency": "GBP",
+        "source": "ebay (via SerpAPI) EBAY_GB: median of 42 matching used fixed-price listings (The Remains of the Day ishiguro)",
+        "url": "https://www.ebay.co.uk/sch/i.html?_nkw=The+Remains+of+the+Day+ishiguro&LH_BIN=1&LH_ItemCondition=3000%7C4000%7C5000%7C6000&_ipg=60",
+        "retrieved_at": "2026-12-13T15:23:15+00:00",
+        "n_listings": 42,
+        "range_p25_p75": [
+          4.51,
+          8.55
+        ],
+        "listing_urls": [
+          "https://www.ebay.co.uk/itm/302427153392?_skw=The+Remains+of+the+Day+ishiguro&itmmeta=01M9QZEETVCBYVE5CZQQAXVARV&hash=item466a1023f0%3Ag%3A5M4AAeSw8xZpOVIU&itmprp=enc%3AAQALAAAA4CHNgUiiE%2FjQhlDTaMiAde9ZzvXCyut0FkGxnp84ukG4Hsuutff3kMtf36TtnUwfJnlNjz8HViYw0qdw3FAkI%2FqohhDojwstTdScxIwOIqNCTwO59dXLFSheThoWmpy9a6P8lF1PZA6j5fsJT9xRSr6j10Uci5LsSndRv7lI5DC5Tt2xoNc9u1kOaqmZxeCIo9Zbq3MfKGoUYrK1HyAmL1PUMPTY2u7xo3pHQ%2Bc0h8xMY7pk0lcS9Frfe1QUcRk1PwsKGHxsPlhmlhNzFb56OZGmT4DI4O6ZJsDIPFLZAg0Z%7Ctkp%3ABk9SR-7tuf_NaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/332766385627?_skw=The+Remains+of+the+Day+ishiguro&itmmeta=01M9QZEETVC3KGBP1P058J9FVY&hash=item4d7a6c15db%3Ag%3A82gAAOSwP65bdVv6&itmprp=enc%3AAQALAAABACHNgUiiE%2FjQhlDTaMiAde%2FNOF7B%2Fwu6TloBOP7S6elCNBRLmvAreB%2BnlSZHm2g5i2HQX5q3HKSY9nCjTePxRxX3BRSXtIyhk%2FxwsdZ2sL6CvF%2FjW7XT%2BcYSuAPImZSIG3UQ3mbbN%2BYpbpM8Z0TpnfRDzpFuK9erzZHAI5WU9uVtg%2BD%2FmfdjzNPXYKtGNst64eml2F%2B0X5wyJzDwb%2F4repjRenEarREosTRNLz3HRGlFyPuSU1Lyg9V5eHd52XGfRv%2FwMPZWztuKFQfbg5xPpiIDulbPXqT%2FWNHNl3VEN9h8YRpkveXbuYvmkUO7q%2Fps1sFgpHQcvknC7kQjewTpzRo%3D%7Ctkp%3ABFBM8O25_81o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/302378536242?_skw=The+Remains+of+the+Day+ishiguro&itmmeta=01M9QZEETV5XQF71SK6K2JQVJ7&hash=item46672a4d32%3Ag%3AnMAAAOSwgu9ZYm-%7E&itmprp=enc%3AAQALAAABACHNgUiiE%2FjQhlDTaMiAde%2BUlH5tjEJGL9h9RwMEowrXZdHy5hhLPgxwr5aV0NGhdWp9N2dWAWbjrEQ49p1vpPi6YmbV0Dgl5O%2FSIPNp6LrFHv2rRMf7gPsYWhM%2BUK4gMmH7IRGtDtT%2BeSS7M5fJ2HDawk3F38ZTnsTNCGn7nNpURmr1EnfaGGxLhelvconeDJ4RP9TqCmaEFe2wetgcCWVIw1nUiMOXI4Grzm98E6W%2BmnfPCvZQDPNMj4HNBQjqNi7WJyYeSl2UReEMbE9LK4kRDxWstnUSQyYHL%2BxXnc0EGEp%2FsbEOluFWe1Kim7vyZ3Sp7IbfExjDhpnGeO82LIs%3D%7Ctkp%3ABFBM8O25_81o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/121838295922?_skw=The+Remains+of+the+Day+ishiguro&itmmeta=01M9QZEETWATRVGYNA4HJ5E07E&hash=item1c5e20db72%3Ag%3AK-0AAOSwNphWa0xx&itmprp=enc%3AAQALAAABACHNgUiiE%2FjQhlDTaMiAde8s%2F8wInkJxkTyviI81GX6NWSkjvvNBtV3dKrXhXiV9XBlqJJX%2BeSF%2BioDe3Ayzh4bQnzr%2BfyQgk5ZhiEiKV5N9sFRYGMq21VzjSum2ITMEcDTtxrxmk%2F13xGYRvUDdJy9dVp3fPFwf3USo6FdyLavzuKoTdYRoGw3AoDMrri5PYBJN%2Bu3hIyYIt14h%2FWxwszS7bheuXOP6z5c1Zdry%2FiizAclG0EapKMdUaMZa3bY88Rv4lQSKMTFA6Oc87yGJupEifMwuuPi1EfGjpBbTRrBMyBC6Dw7YjI2rqSEJu2J%2B%2Bo8Q5DtoXb3Ub2r1p0vFlWs%3D%7Ctkp%3ABFBM8O25_81o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/143904865965?_skw=The+Remains+of+the+Day+ishiguro&itmmeta=01M9QZEETWSH7D5V3MPAAYKAWC&hash=item218165fead%3Ag%3AVNsAAeSw6odpM%7E-7&itmprp=enc%3AAQALAAAA4CHNgUiiE%2FjQhlDTaMiAde%2FcFam2XBHFlm95txcdX4b4ShD0pMBTOwDu2R6PQbCYXyJo6uXGzK4%2BypFtoIsmWkaPGFd0PnRDT9pgvADatk3miO%2FErXheRWuthpXxcwXB9iQxkpXFPtRCh%2FQgOFybhNaoInMWspBssOmMzV17kB1I3mqMw8G2yW8my1XM4%2Bco67CmFjkkEIldKzJ7Yd243kzkv%2BjjkDPZL%2BW5W86pfavUW7om1jsUilk67gVDu9I3ZConWW0ibrlNZpUC0Y%2F5mdsWNjHVC9PCya3vGcTqwEf1%7Ctkp%3ABk9SR_Dtuf_NaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000"
+        ],
+        "condition_assumed": "Used, good (eBay conditions Used/Very Good/Good/Acceptable); asking price, postage excluded",
+        "converted": false
+      },
+      "orientation": "upright",
+      "spine_text_read": {
+        "title": "THE REMAINS OF THE DAY",
+        "author": "ISHIGURO",
+        "publisher": "",
+        "other": "",
+        "legibility": "clear",
+        "second_read": false
+      },
+      "catalog": {
+        "source": "google_books",
+        "url": "https://play.google.com/store/books/details?id=MSurBex2xcUC",
+        "first_published": 1989,
+        "edition_resolved": false
+      },
+      "possible_match_for_reviewer": "",
+      "dimension_method": "format",
+      "dimension_confidence": 0.32,
+      "scale": {
+        "px_per_cm": 28.042,
+        "method": "format",
+        "anchors": 6,
+        "spread": 0.03,
+        "confidence": 0.32
+      },
+      "frame_box_px": [
+        199,
+        235,
+        271,
+        882
+      ],
+      "observations": [
+        "frames/00000_0000.00.jpg#t=0.00"
+      ],
+      "appraisal_reasons": [],
+      "policyholder_notes": [],
+      "crop": "crops/B001.jpg"
+    },
+    {
+      "id": "B002",
+      "shelf": "unassigned",
+      "position": 2,
+      "frame_ref": "frames/00000_0000.00.jpg#t=0.00",
+      "status": "identified",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": 23.9,
+      "spine_thickness_cm": 3.9,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 19.59,
+        "currency": "GBP",
+        "source": "serpapi uk: median of 4 matching new fixed-price listings (Dune herbert)",
+        "url": "https://www.google.com/search?tbm=shop&q=Dune+herbert&gl=uk",
+        "retrieved_at": "2026-12-13T15:23:17+00:00",
+        "n_listings": 4,
+        "range_p25_p75": [
+          13.27,
+          52.68
+        ],
+        "listing_urls": [
+          "https://www.google.com/search?ibp=oshop&q=Dune herbert&prds=catalogid:18166824482367648209,productid:4269707830491821496,headlineOfferDocid:7070344648299014585,imageDocid:17683839377203426747,rds:PC_15777190384938691350|PROD_PC_15777190384938691350,gpcid:15777190384938691350,mid:537061,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Dune herbert&prds=catalogid:1840026627175411749,productid:563789272620091313,headlineOfferDocid:6998048690414646235,imageDocid:2107291799187514759,rds:CID_1840026627175411749|PROD_CID_1840026627175411749,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Dune herbert&prds=catalogid:7357843695071430476,productid:12820305162377013299,headlineOfferDocid:11815776980842376121,imageDocid:13985579203427521410,rds:PC_6597011268311379513|PROD_PC_6597011268311379513,gpcid:6597011268311379513,mid:537061,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Dune herbert&prds=catalogid:18041297699119508016,productid:3570283936638634513,headlineOfferDocid:13729499018952598267,imageDocid:5921196336189502504,rds:PC_15948217419593625042|PROD_PC_15948217419593625042,gpcid:15948217419593625042,mid:576462707500502286,pvt:hg&hl=en&gl=uk&udm=28"
+        ],
+        "converted": false
+      },
+      "used_value": {
+        "amount": 6.9,
+        "currency": "GBP",
+        "source": "ebay (via SerpAPI) EBAY_GB: median of 13 matching used fixed-price listings (Dune herbert)",
+        "url": "https://www.ebay.co.uk/sch/i.html?_nkw=Dune+herbert&LH_BIN=1&LH_ItemCondition=3000%7C4000%7C5000%7C6000&_ipg=60",
+        "retrieved_at": "2026-12-13T15:23:18+00:00",
+        "n_listings": 13,
+        "range_p25_p75": [
+          5.5,
+          23.72
+        ],
+        "listing_urls": [
+          "https://www.ebay.co.uk/itm/297848238131?_skw=Dune+herbert&itmmeta=01M9R00KRQY20F1JK36RM6HEAP&hash=item4559237033%3Ag%3A-3cAAeSwlJ9pQO2N&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde8BcK49OqA0a4vTMPgn2jnRcs7ylc1%2B0kX2vjUtB2AOQ600IAphZEdgZ5c1K6P%2FFwM40yg%2Fom4%2BSp6F2BKzOmjfd2OihBq36yFjGzEYhnJrAoA9poS7xlsVSi2J9lOaEYIQrsOLhMw1rLDlR19qMfAhc40ZZ%2B5ZURVT3L%2B%2FU4HnyTuILktL1EaAR6E6Q6h2pjS%2FFiApBVH%2Fe3orteLo194bvfj0lxw%2BqwNkoVjdYzLYJZaCsbbbV1MdYsgfDLHoRyWSbY1wREdI3fpF6aJ6bU6max0HNjaugb%2FAYnV393oeyQ%3D%3D%7Ctkp%3ABk9SR9K8goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/307317292671?_skw=Dune+herbert&itmmeta=01M9R00KRQSQN0FNPT6KYCT31G&hash=item478d89be7f%3Ag%3AMbQAAeSwnANrBJXJ&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2FBTMHlSpz8w%2FNn4mo2U0%2BxS2VziGpDBeT6bt2lkukB6xK1pB4WUgYSvIyBd6fRV0FomowYnlW4IF5Bi9Mgx%2FEzH%2Bh9T0r5LKOK37XmO15%2FmrzJoKunlYWpNUGYgfRkVCzPtZPyPl1GBet7nnEO9e81Uki3ch8S1QWf7EqcxDmqAVsGhFPdN490CrxDabBdreDqi2VCmxlMeGyDiz%2BSljhhb%2BQe0eCnhikPQENO8Vuy5EBxlcXHIOQyRgk8JlRh3I26QmCUgRhLjPkJYql08OPGjLbrB15YrOH2it6Vrc%2BVVg%3D%3D%7Ctkp%3ABk9SR9K8goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/168800514293?_skw=Dune+herbert&epid=10082903320&itmmeta=01M9R00KRQH4WXGDKKCCFND78D&hash=item274d4b70f5%3Ag%3A9ukAAOSwoQxf%7ExPo&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2BHJyE3zlbbI7PcoyFu3AkBZKBd%2B9soFBwRHdZgbRuxhsDC88pQWXLgzZBgbbg1DGel2cdA5SwxA8rxF9AuU5%2FAbP6AxrXaw%2B5DqyxWfaSukG33LJVvusEZ94cVurNf%2FxOkuGfxKpN11AHQwGhV3N5KJ6pTkwZC51%2BPV%2BKkvzk7nTfHu6vKUO8KEW7a%2F21%2FIYfwqyXFd1wpIcsL7kucdM7ostMbnh30kYy%2B5QmW%2BN78odGN03mx8xnlNUTZBmNoI6CmAPrI%2FZ6gJApY0CKnrUWPaXrHAJ9eiJrif72M1wyOBw%3D%3D%7Ctkp%3ABFBM0ryCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/307326101140?_skw=Dune+herbert&itmmeta=01M9R00KRRV3V9D5FAZ7HH2Q1B&hash=item478e102694%3Ag%3AssQAAeSwr31rCGnJ&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde9zm%2B6wmSnLNYX0LYMeYcpLBj3FgjOcmssnF%2FH5ZtzBmnCuNoTeYTx6em1etClmGIk%2Fzs%2BTxIJ9dQslSwhy%2F7Gf%2FrCInL%2BjK10bzBlvLxOHmsWP0i0wx%2BnnTYPtuPjXvLwC2XiXCUVIWYucpWcMVJg%2BV7LVibyaaSs64QAx0VzmAu4%2Fq8eQri5aWkl3BzlxZrT5aL6ZQme3FQ0dpoiHMmbaMB4ieldTIclgS4nyCEz8MKZC27MCd5YVmYG9CVULvuw%3D%7Ctkp%3ABk9SR9K8goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/960215893349?_skw=Dune+herbert&epid=10082903320&itmmeta=01M9R00KRR6C6E5CXZQ4RB7WTZ&hash=itemdf9153c565%3Ag%3ArG4AAeSwzipq%7EwYw&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde8atm7ubUU%2BdZ1MgZKoW4jsVmBOK8v4DOKBHus%2Fl7C9wuduTNANeZHH7Ujth6%2FAqOV5gVPE4UiQs35tGO3JszNW%2FZiljOjkhGuAgv3kKFrZw0c4dVh7kKbeqfX4guwoCDXRFMvNwZq7rsvTNkbhQi1oRZongQRvSodzw3eDuzMEt5868pBe5q4zdm%2FEDRl7zMVZ1pYKzdSK%2F8GSDb8pFKiQKRNS1CcBn0ui%2FI4PV5RTzm6Ql9bY7oX8cwi%2F8Akdj4A%3D%7Ctkp%3ABk9SR9K8goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000"
+        ],
+        "condition_assumed": "Used, good (eBay conditions Used/Very Good/Good/Acceptable); asking price, postage excluded",
+        "converted": false
+      },
+      "orientation": "upright",
+      "spine_text_read": {
+        "title": "DUNE",
+        "author": "FRANK HERBERT",
+        "publisher": "",
+        "other": "",
+        "legibility": "clear",
+        "second_read": false
+      },
+      "catalog": {
+        "source": "google_books",
+        "url": "https://books.google.com/books/about/Dune.html?hl=&id=saONEAAAQBAJ",
+        "first_published": 1965,
+        "edition_resolved": false
+      },
+      "possible_match_for_reviewer": "",
+      "dimension_method": "format",
+      "dimension_confidence": 0.32,
+      "scale": {
+        "px_per_cm": 28.042,
+        "method": "format",
+        "anchors": 6,
+        "spread": 0.03,
+        "confidence": 0.32
+      },
+      "frame_box_px": [
+        271,
+        211,
+        381,
+        882
+      ],
+      "observations": [
+        "frames/00000_0000.00.jpg#t=0.00"
+      ],
+      "appraisal_reasons": [],
+      "policyholder_notes": [],
+      "crop": "crops/B002.jpg"
+    },
+    {
+      "id": "B003",
+      "shelf": "unassigned",
+      "position": 3,
+      "frame_ref": "frames/00000_0000.00.jpg#t=0.00",
+      "status": "identified",
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": 20.3,
+      "spine_thickness_cm": 2.8,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 10.99,
+        "currency": "GBP",
+        "source": "serpapi uk: median of 3 matching new fixed-price listings (Middlemarch eliot)",
+        "url": "https://www.google.com/search?tbm=shop&q=Middlemarch+eliot&gl=uk",
+        "retrieved_at": "2026-12-13T15:23:16+00:00",
+        "n_listings": 3,
+        "range_p25_p75": [
+          10.0,
+          15.99
+        ],
+        "listing_urls": [
+          "https://www.google.com/search?ibp=oshop&q=Middlemarch eliot&prds=catalogid:1444736565554748937,productid:6291214584633020513,headlineOfferDocid:9856497519460751440,imageDocid:4356406734295105260,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Middlemarch eliot&prds=catalogid:15960716242434233165,productid:18074341942071118416,headlineOfferDocid:6089013879086067875,imageDocid:18048085445611547295,rds:CID_15960716242434233165|PROD_CID_15960716242434233165,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Middlemarch eliot&prds=catalogid:465018853736755842,productid:8299721504043975760,headlineOfferDocid:1508358353865403933,imageDocid:15477961185665447265,rds:CID_465018853736755842|PROD_CID_465018853736755842,pvt:hg&hl=en&gl=uk&udm=28"
+        ],
+        "converted": false
+      },
+      "used_value": {
+        "amount": 6.34,
+        "currency": "GBP",
+        "source": "ebay (via SerpAPI) EBAY_GB: median of 29 matching used fixed-price listings (Middlemarch eliot)",
+        "url": "https://www.ebay.co.uk/sch/i.html?_nkw=Middlemarch+eliot&LH_BIN=1&LH_ItemCondition=3000%7C4000%7C5000%7C6000&_ipg=60",
+        "retrieved_at": "2026-12-13T15:23:18+00:00",
+        "n_listings": 29,
+        "range_p25_p75": [
+          5.13,
+          12.03
+        ],
+        "listing_urls": [
+          "https://www.ebay.co.uk/itm/880190131599?_skw=Middlemarch+eliot&itmmeta=01M9R00K7GB16FZEHMG5SWP0PK&hash=itemccef6b8d8f%3Ag%3ARKcAAeSw6UZrGDtF&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde8SDiFwrnadKJ%2FiRr9RK%2B7HARtgJGcU7Ae8tdPdW%2BQVTA5McaBzFjKzbPsm3kZL7KzmXl4JD27MR5awDHiHB01ItHIZHVO%2FRS4tGpQkKDGm0zNZLJ%2FFhhyrqaLoZQjE1inhl8CdV5LQe5vLdKprkd0Iyka2vcZzhxpcWcKTpM7u7KjWj0gS3%2FGdtg2hmjrj5V82hEOmCT7GWUpCJGaBpIB1VGMx7G0dR%2BY5Q7l%2Bd74leuiNbje1zwrkbBiJaKAYI%2Fc%3D%7Ctkp%3ABk9SR5y0goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/168896815611?_skw=Middlemarch+eliot&itmmeta=01M9R00K7G4NXDHMWJ44HWMXP5&hash=item275308e1fb%3Ag%3A6hMAAeSwNARrDgt9&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde8zGmv5KAsNjmcbfKFxUcEg191s0tChztv5lz%2BJPLC%2FQJPdDJvAohl7faZX7wU%2FETgY1TZMhF4x4BD%2FQBE7K1GwP2h1gVBNXkuebwElUiopHKiB38KvIOY2gz4PTLoMFD3n4z4W1iED3OpRwIHrElhAUsCBrTfPPeC3YnYfXKU5dKxIF0xnLzb3Cf0Z6vlvZz5P8X6%2FlUQypXg1N7oSkQMhJ3f21eBezUVA0aChrv0wzasoeJc96fd1mlFL1XDhGpN%2FPFMow3lpu1afGQIC73XjqEd3KKdEGOn6elrAH1p%2BEA%3D%3D%7Ctkp%3ABFBMnLSCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/137994499328?_skw=Middlemarch+eliot&epid=87188824&itmmeta=01M9R00K7GXTFEHMW8W9QKZX05&hash=item20211cf500%3Ag%3Aq4MAAeSwzb9rGHOy&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2B%2BYBDEiYCvZfVjYcgGrMV%2BiiqoS4Er1Bz6NTV6Liyn4uf3PMjrMO0amk%2FQfdOzR75sY2Vy2qkrOPLXadkQ7IjbK%2FIoHAz7TbGASbfELxmopeg5DYQBb4knlpM9xf%2BjPS5cFvbgzgImWyIIgWbKpPGyPI56AZVZ1sTkHibNXEUAdaL6bWzg0uoXLnjoBIabnjcjHmiT9VeSiWzXIO9Jm2acPjZXDUCSTs91m2qBhcgkzmto8gfGeYSsYcSMOx6k8IqRRMghfeFHebAkmcvzzVwoaClQDvlQLtQcObM2zg6jHA%3D%3D%7Ctkp%3ABFBMnLSCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/304064939262?_skw=Middlemarch+eliot&epid=90770474&itmmeta=01M9R00K7H5N01TRVRDQZ25XYQ&hash=item46cbaec4fe%3Ag%3AAfUAAOSwEIhg7Z5-&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde9CQDd%2Fu1NanDKzKYz8JCEYOoloo2Poo52FV61Ob2hB1VVGkZiMXVjV65A%2BFiYk9vPvHBvY7%2FMI8sUbRVBTo%2FLbadeynHanTZ4ISFzYGizjOyq%2BnARZmN5FlvQ4NMQK0QYXo5k06ePdSy3tQ9RGMVY6CT%2B8iYkfUwWeoyJA2m8SPNWlLUCT8gLZHSJLRkNTDv%2FhxhNWKKp%2Bsz0p2YEXzB0p2OSIJ6avyia0vBhgzd3jhx1IvzQMam878AkfT94R2NaqgW%2Fgtq80TBNxfO4FKYh%2FDkIg5tbKC5MIjPeuVQ%2F5FA%3D%3D%7Ctkp%3ABFBMnLSCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/840206215449?_skw=Middlemarch+eliot&itmmeta=01M9R00K7H2SBHAHZ2Y0FYE7SB&hash=itemc3a0316919%3Ag%3ARBEAAeSwh9trGXTe&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde%2FYq%2B3xbyGXpituxITyKcnSFCWqdhLR2DenEzVCRLzsgexe%2FUTO%2FgkzJ0V5HWQEjfcRoQ8zoi%2BkBPXQT3MqyXOg2Yqi6g5Nzg8sXpPUDxVGuDDDam5FsBI%2BDV%2BA%2FkxkkRpKBrFX%2BwVPGmTsiWDhezz9FuoNnrupvInb9nG3f9oYQ9WLBszsxDJvw62upKj51nj368FQS30S3yGcouV37NYXSKN7MMkrbm1y6r3f8KP1l7lCiS3gun5egGVCb5kIoXg%3D%7Ctkp%3ABk9SR5y0goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000"
+        ],
+        "condition_assumed": "Used, good (eBay conditions Used/Very Good/Good/Acceptable); asking price, postage excluded",
+        "converted": false
+      },
+      "orientation": "upright",
+      "spine_text_read": {
+        "title": "MIDDLEMARCH",
+        "author": "GEORGE ELIOT",
+        "publisher": "",
+        "other": "",
+        "legibility": "clear",
+        "second_read": false
+      },
+      "catalog": {
+        "source": "google_books",
+        "url": "https://books.google.com/books/about/Middlemarch.html?hl=&id=11TmzzQw7p0C",
+        "first_published": 1800,
+        "edition_resolved": false
+      },
+      "possible_match_for_reviewer": "",
+      "dimension_method": "format",
+      "dimension_confidence": 0.32,
+      "scale": {
+        "px_per_cm": 28.042,
+        "method": "format",
+        "anchors": 6,
+        "spread": 0.03,
+        "confidence": 0.32
+      },
+      "frame_box_px": [
+        381,
+        314,
+        460,
+        882
+      ],
+      "observations": [
+        "frames/00000_0000.00.jpg#t=0.00"
+      ],
+      "appraisal_reasons": [],
+      "policyholder_notes": [],
+      "crop": "crops/B003.jpg"
+    },
+    {
+      "id": "B004",
+      "shelf": "unassigned",
+      "position": 4,
+      "frame_ref": "frames/00000_0000.00.jpg#t=0.00",
+      "status": "identified",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": 24.1,
+      "spine_thickness_cm": 3.4,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 9.49,
+        "currency": "GBP",
+        "source": "serpapi uk: median of 20 matching new fixed-price listings (The Great Gatsby fitzgerald)",
+        "url": "https://www.google.com/search?tbm=shop&q=The+Great+Gatsby+fitzgerald&gl=uk",
+        "retrieved_at": "2026-12-13T15:23:16+00:00",
+        "n_listings": 20,
+        "range_p25_p75": [
+          6.71,
+          14.58
+        ],
+        "listing_urls": [
+          "https://www.google.com/search?ibp=oshop&q=The Great Gatsby fitzgerald&prds=catalogid:17520227578632772675,productid:833315454170698833,headlineOfferDocid:859513836964729819,imageDocid:18102346663155580479,rds:PC_12956202341072650439|PROD_PC_12956202341072650439,gpcid:12956202341072650439,mid:576462784394128370,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Great Gatsby fitzgerald&prds=catalogid:12809771430465359542,productid:4400456034188791046,headlineOfferDocid:2299226438579125160,imageDocid:8258270344760490810,rds:PC_16522277038765093574|PROD_PC_16522277038765093574,gpcid:16522277038765093574,mid:560039,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Great Gatsby fitzgerald&prds=catalogid:8446523558766261150,productid:14988682669760641875,headlineOfferDocid:7119129444902309093,imageDocid:1651443267634132916,rds:PC_3630952054786853117|PROD_PC_3630952054786853117,gpcid:3630952054786853117,mid:576462919079494191,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Great Gatsby fitzgerald&prds=catalogid:18232991420237908502,productid:10690360927154885747,headlineOfferDocid:2482505744384235969,imageDocid:6996401030417200796,rds:PC_11724565907596022982|PROD_PC_11724565907596022982,gpcid:11724565907596022982,mid:560039,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=The Great Gatsby fitzgerald&prds=catalogid:10048629318410530232,productid:17671737227479652840,headlineOfferDocid:8438905225714443721,imageDocid:4111456573161079126,rds:PC_17966686740755935170|PROD_PC_17966686740755935170,gpcid:17966686740755935170,mid:560039,pvt:hg&hl=en&gl=uk&udm=28"
+        ],
+        "converted": false
+      },
+      "used_value": {
+        "amount": 3.7,
+        "currency": "GBP",
+        "source": "ebay (via SerpAPI) EBAY_GB: median of 30 matching used fixed-price listings (The Great Gatsby fitzgerald)",
+        "url": "https://www.ebay.co.uk/sch/i.html?_nkw=The+Great+Gatsby+fitzgerald&LH_BIN=1&LH_ItemCondition=3000%7C4000%7C5000%7C6000&_ipg=60",
+        "retrieved_at": "2026-12-13T15:23:18+00:00",
+        "n_listings": 30,
+        "range_p25_p75": [
+          3.36,
+          4.69
+        ],
+        "listing_urls": [
+          "https://www.ebay.co.uk/itm/801027121706?_skw=The+Great+Gatsby+fitzgerald&itmmeta=01M9R00KDMMSVZCQ8A5BT02HCE&hash=itemba80efe22a%3Ag%3AYRcAAeSwIJlrGq9U&itmprp=enc%3AAQALAAABACHNgUiiE%2FjQhlDTaMiAde%2BH0SVz8gKRdeb91rb7ht%2BnbYLJ5bOAkAfhFqHFhaU1zOl%2BwDEHt%2Fvcv8UlOMOKYMdRvRDMXsvFoE3QDO8fPlYN8lKTW0UXdNBxrNBAvz7%2BHyecYeUUGIOPq6WAR5yPc4%2FRTwpi5b9C6VYbgL10SEa8CPFg9ZOEiX%2BG4ih7wW1U3dVWe3C0Q%2FX6rS05bNgl7wpr2Qo70VDfFry%2F6M1Pz9E%2FAZ%2FjA4s%2BSQxXdlCjSq4y4PHstGIJxL6Pabv2gKD0XVTvz8RSEkZMQROnvxNAvWVts85blm2KSPkj8a9v3O1%2BbSHfqt%2BKleQEtD7iH8qqhYI%3D%7Ctkp%3ABk9SR5S3goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/391501671178?_skw=The+Great+Gatsby+fitzgerald&itmmeta=01M9R00KDMEW8JRN7YQ81W5Q6M&hash=item5b27516b0a%3Ag%3AL1oAAeSwcLppQBCk&itmprp=enc%3AAQALAAABACHNgUiiE%2FjQhlDTaMiAde9q4UoudVvO5bwPyye1zzi%2BgBEnSmkYCUltfqepHOCiAr%2FgMGIlU1PCsfVAbr9j8H6bfyKJqMpQ4%2B8aKfLWeY6n5i4m0yIrIH84HjAnY4cX%2FeM34GkEfT0yWLGFvfrglnme3Mrbk2GVt0G6numCTgR1sxW%2FciT3PrjQxvLgigt3w4EVECRqI7UqtCPVjty0PkEttVQO76cEg%2F38rh%2F4Ya%2FLVNKIgL7FZXV0WggQRVMFXNIrc4dCtmAOzbp6lt0Ts5XS3PeABSxHSyAH%2BHmkPq6%2BlLP6gNkXR0ffAWy0HicflPnKjLYZjYu9G0Kc%2FsSnszk%3D%7Ctkp%3ABFBMlLeCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/960028369765?_skw=The+Great+Gatsby+fitzgerald&epid=8081530364&itmmeta=01M9R00KDNNPJMMZ5CPTEHZ8PF&hash=itemdf86266365%3Ag%3ArMEAAeSw78VqxcjZ&itmprp=enc%3AAQALAAAA4CHNgUiiE%2FjQhlDTaMiAde9O0Xxw%2BkCP1aotTpiYNjLHfW4cABzEql4QDbD%2B4sOn%2FOHraDIo4HuX%2BwRQQbuRq8uR8HrzpovG%2FjdTm9GWGT3B2Nd18eYivfqhXyzBTutuQT9kgMeYCI5r3Sm5VKiCSddAURHpae2H9KdCf29k2wimx2srxlKIEy5fNGPCXK%2BYxycEs7HnfgHXfe7lmdvimCJT%2BBlYZG7mzrSebcy8U37DpPbq3fhvy8kij2n1mv9g3wlEIgvfsuMKR2IslWUVTSfLxV1AC%2BldEhzRq1QOLJrT%7Ctkp%3ABk9SR5a3goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/295346736859?_skw=The+Great+Gatsby+fitzgerald&itmmeta=01M9R00KDNMA0EGVTKE51RB6J4&hash=item44c4098edb%3Ag%3Av0QAAOSw8bpjdu4E&itmprp=enc%3AAQALAAABACHNgUiiE%2FjQhlDTaMiAde%2F5kDsNcT%2FWwl0mCKZYupff3dtL1B%2BqidMzHUedCziWY5und%2B6wgaqdz6A1pIsfclRX8Q4eS7Ezx1aZpybvjJGfI6WXHxgj0yZzlG0hsFdk9eI8QMylm3YD%2FBnPo30eZzhU3CSqCQjAMqHARM0TbV4tY60A8p2jEML%2BO%2BdgccUHxqo0hRcwVTvz74%2BJCaaZn9NzQtDVxL0M%2BrtAs6Jk8%2FKIZTFOYXMuJwz5ei7nhiB30t5Xbqc%2FTEPrblk0juoWSx5%2FU2HWn8wy2k5I4qUQbMZDneEZrLIXn2iQGGCcpdyfXolXEUobM0PyXKNc2vvYWus%3D%7Ctkp%3ABk9SR5a3goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/302373915332?_skw=The+Great+Gatsby+fitzgerald&itmmeta=01M9R00KDNN17X45W8MGGK1JX6&hash=item4666e3cac4%3Ag%3A2XoAAOSwXXxZXKex&itmprp=enc%3AAQALAAAA4CHNgUiiE%2FjQhlDTaMiAde%2FSP6iJKbFOFt%2FvBZh7YX0jCIBAHKNuv6ViR4QMQXj8j5OBR8mrnYnR2qDatqUf1pbsyQ3ydkuupJIpvSEpovMzipwFYVhjet4VxX56aOqp5q%2FGTfG4FikHYWZ443AuLx8Izx9v07QMTO6B6MX67Tqetg7dXEmhVFjRjbVrbG8RG3iQK5USvNPWvu5XC5F0Yrbc722r9cXZBOaHZnPK3J2Uh1YehGCb0s2sQ1Y0r59ilxJQv4%2FrfhUqMihFlL0o2iyc3wEiCtVmKXQzVlJJ2NOE%7Ctkp%3ABk9SR5a3goDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000"
+        ],
+        "condition_assumed": "Used, good (eBay conditions Used/Very Good/Good/Acceptable); asking price, postage excluded",
+        "converted": false
+      },
+      "orientation": "upright",
+      "spine_text_read": {
+        "title": "THE GREAT GATSBY",
+        "author": "FITZGERALD",
+        "publisher": "",
+        "other": "",
+        "legibility": "clear",
+        "second_read": false
+      },
+      "catalog": {
+        "source": "google_books",
+        "url": "https://books.google.com/books/about/The_Great_Gatsby.html?hl=&id=BNYbYAAACAAJ",
+        "first_published": 1920,
+        "edition_resolved": false
+      },
+      "possible_match_for_reviewer": "",
+      "dimension_method": "format",
+      "dimension_confidence": 0.32,
+      "scale": {
+        "px_per_cm": 28.042,
+        "method": "format",
+        "anchors": 6,
+        "spread": 0.03,
+        "confidence": 0.32
+      },
+      "frame_box_px": [
+        460,
+        207,
+        554,
+        882
+      ],
+      "observations": [
+        "frames/00000_0000.00.jpg#t=0.00"
+      ],
+      "appraisal_reasons": [],
+      "policyholder_notes": [],
+      "crop": "crops/B004.jpg"
+    },
+    {
+      "id": "B005",
+      "shelf": "unassigned",
+      "position": 5,
+      "frame_ref": "frames/00000_0000.00.jpg#t=0.00",
+      "status": "identified",
+      "title": "Beloved",
+      "author": "Toni Morrison",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": 24.5,
+      "spine_thickness_cm": 3.9,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 9.99,
+        "currency": "GBP",
+        "source": "serpapi uk: median of 10 matching new fixed-price listings (Beloved morrison)",
+        "url": "https://www.google.com/search?tbm=shop&q=Beloved+morrison&gl=uk",
+        "retrieved_at": "2026-12-13T15:23:16+00:00",
+        "n_listings": 10,
+        "range_p25_p75": [
+          9.99,
+          16.15
+        ],
+        "listing_urls": [
+          "https://www.google.com/search?ibp=oshop&q=Beloved morrison&prds=catalogid:14738096903871701141,productid:8873511992370201506,headlineOfferDocid:8585029391648025505,imageDocid:8228704934327846201,rds:PC_2915733885948408531|PROD_PC_2915733885948408531,gpcid:2915733885948408531,mid:4873797,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Beloved morrison&prds=catalogid:34833437688323308,productid:5745049414394257104,headlineOfferDocid:8457553396554869359,imageDocid:9791729475600683952,rds:PC_2915733885948408531|PROD_PC_2915733885948408531,gpcid:2915733885948408531,mid:4873797,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Beloved morrison&prds=catalogid:12886028385297423809,productid:1337657882164928435,headlineOfferDocid:6198586116935057790,imageDocid:8604366205189570740,rds:PC_10682041582689254843|PROD_PC_10682041582689254843,gpcid:10682041582689254843,mid:576462234744746110,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Beloved morrison&prds=catalogid:14674542597654467444,productid:15368910541373273404,headlineOfferDocid:15543689902935899402,imageDocid:11718631287306756962,rds:PC_9203840728526728890|PROD_PC_9203840728526728890,gpcid:9203840728526728890,mid:4873797,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Beloved morrison&prds=catalogid:10934649179397466411,productid:961477870805970738,headlineOfferDocid:10311847877510216776,imageDocid:3112745802825320512,rds:PC_5211000397335845171|PROD_PC_5211000397335845171,gpcid:5211000397335845171,mid:4873797,pvt:hg&hl=en&gl=uk&udm=28"
+        ],
+        "converted": false
+      },
+      "used_value": {
+        "amount": 8.56,
+        "currency": "GBP",
+        "source": "ebay (via SerpAPI) EBAY_GB: median of 39 matching used fixed-price listings (Beloved morrison)",
+        "url": "https://www.ebay.co.uk/sch/i.html?_nkw=Beloved+morrison&LH_BIN=1&LH_ItemCondition=3000%7C4000%7C5000%7C6000&_ipg=60",
+        "retrieved_at": "2026-12-13T15:23:18+00:00",
+        "n_listings": 39,
+        "range_p25_p75": [
+          5.56,
+          10.87
+        ],
+        "listing_urls": [
+          "https://www.ebay.co.uk/itm/138002635487?_skw=Beloved+morrison&itmmeta=01M9R00K0S31FK63HG95E51RM5&hash=item2021991adf%3Ag%3AWCkAAeSw6MVrHStH&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2FpsI1GzDmxeFvokAj4YfxkFDeLPnQsa6KAXIJcIllxxWpSq%2B4IkdKfD4tgTbXvqFdr2cE4wzN1B83Kzq9Xlkkvgu6t0YM2Y6cNgQm%2Fa59qYTOWBE%2FJ9ob3tm%2BqTyXr1zKzww1EdZG%2BMdwJnLgLC%2BQCRr0C1tsRq7icjJLhJaQddEph7UOHYCFBf2ffs61Pt7NzkbPJEnP8L3zK5cdFXDuzj7S7GuVICLT8hmm%2BNH5jOc%2BDysh0spXlkxT%2F0x0VtsOMnnXJLWqrm9crZAB7fZgaj3fFutvLNPUy8P1IlWm4Xg%3D%3D%7Ctkp%3ABFBM8LCCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/392627969030?_skw=Beloved+morrison&itmmeta=01M9R00K0SSCT4HBCRDXQ1E2T2&hash=item5b6a735c06%3Ag%3AxNkAAeSwi0ZpQTqA&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2FlhONca2YyHsElK91xJl0ADg1j1gPdmxFxUUt0tvkXkyxGw13b%2FLGOqF%2BKYI2c%2BSzGeWa71iWcw616Ih1OsRDPgb1MA2E9fLqgujYVHK3Z4YjdPjAbPAQ9OXyVMqYvAD8bZdrJeTqAgR%2FFysJudtHPRsMFB4cZFrjPQW%2FJubE%2FtZDwolK6RokxeRapmB56hBjsr6fM8UDuwUxVCJr%2BMXs1EiqxOh8eHCJTCaVLIXpgp2cFOY01lHycTkXu7PgFGEwjE95puI3YrqIYe0iNgAnluzcL2swzAJsB3aThXCn2%2BA%3D%3D%7Ctkp%3ABFBM8LCCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/307174780325?_skw=Beloved+morrison&itmmeta=01M9R00K0SC54T552M4S43T0YG&hash=item47850b2da5%3Ag%3A6sEAAeSwDW5qpMvZ&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde86yj1W10m1plm2bvkpbuWbzYzBY%2Fgs1l0Ox%2B8jG2NswGUTiVsyJ5l7DaTvkjE%2FEfCTozqht9J473oBJtHqtzTiDeS72QUYMk%2Bspk3erzBO%2FE7TeDy3uxP7fKtpJwkwy%2FlhnhlN9JSm3nz52RG83FVxQK8xVvDWT5pZ%2BdYCNBMdLWkQCgYtDDcGwHgFnYVV%2B0Bki8k8FmwITAUcDP%2BEu3Jb0iLv%2FKBJ%2BC66Iv91hKvyJbVvNoboHACv1uoOrFRykm%2F9ybCF3ktugCLnTsbIBbIIRmy0Ug07KITDbq97py2zmg%3D%3D%7Ctkp%3ABFBM8LCCgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/307174812293?_skw=Beloved+morrison&itmmeta=01M9R00K0SWG9YBTQG91WFR3Y7&hash=item47850baa85%3Ag%3A9uwAAeSwoXNqpNNV&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde9LOC0fDdj9zvTQq20YEKOhtkIgu5Ct6CdR2WiqEuJMmj9LU%2BF8Yf1m4lSXaLGzrZ0a0ipAC15HggpnEljU76WsD4aL0kYVsVHKtFI16YtCdvkZ68jThO4V9immN0tFARwP11YU7wMxt3fYA%2FL0RZFc0ElUG3zN3fwyUml6Cff8Inzh9HHpuibot7%2FMsdiBAU6UmDTtC%2BsE7nUHkNZbSu%2Fy9lVQ7OI4bwkH3J67MkRZMnuts69wXBYagbgMD7rZVACb9bX72cvTnd5c8MctfZMB%2FGd%2FyDH5XQhPvTU6y9CHVA%3D%3D%7Ctkp%3ABk9SR_CwgoDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/142840842888?_skw=Beloved+morrison&epid=90635117&itmmeta=01M9R00K0TQDRBP6MWNHNMVPV6&hash=item2141fa4a88%3Ag%3AHJYAAeSwsU5pM1Rl&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde%2BtIPRSN0GeymrzUWkchxbjm4e1mABgU4Tmkp5CyiRIz42TwP7C1%2F9LPTN8WvBFq4vd4%2BE6X1Mid2QLq%2F6JSt0PI4khhBxLh7G3rEvybG5cDfXzyRNjbt0czXIHYm0tCTcmu%2FoJlP%2FYBJhJGOS3LL9DOq6hoCX1BM9Ko%2Fdv8ykXzpvanNfrkBKcI4cVOI4U7CaQJDjtKwm%2BD4qjtS3zYl44LBRNZR3nGPmJ5zQmEGprXq32ey0WA7lv0pi9QjFvu7U%3D%7Ctkp%3ABk9SR_CwgoDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000"
+        ],
+        "condition_assumed": "Used, good (eBay conditions Used/Very Good/Good/Acceptable); asking price, postage excluded",
+        "converted": false
+      },
+      "orientation": "upright",
+      "spine_text_read": {
+        "title": "BELOVED",
+        "author": "TONI MORRISON",
+        "publisher": "",
+        "other": "",
+        "legibility": "clear",
+        "second_read": false
+      },
+      "catalog": {
+        "source": "google_books",
+        "url": "https://books.google.com/books/about/Beloved.html?hl=&id=Q-AOAQAAMAAJ",
+        "first_published": 1987,
+        "edition_resolved": false
+      },
+      "possible_match_for_reviewer": "",
+      "dimension_method": "format",
+      "dimension_confidence": 0.32,
+      "scale": {
+        "px_per_cm": 28.042,
+        "method": "format",
+        "anchors": 6,
+        "spread": 0.03,
+        "confidence": 0.32
+      },
+      "frame_box_px": [
+        554,
+        194,
+        663,
+        882
+      ],
+      "observations": [
+        "frames/00000_0000.00.jpg#t=0.00"
+      ],
+      "appraisal_reasons": [],
+      "policyholder_notes": [],
+      "crop": "crops/B005.jpg"
+    },
+    {
+      "id": "B006",
+      "shelf": "unassigned",
+      "position": 6,
+      "frame_ref": "frames/00000_0000.00.jpg#t=0.00",
+      "status": "identified",
+      "title": "Atonement: A Novel",
+      "author": "Ian McEwan",
+      "edition": "",
+      "isbn": "",
+      "spine_height_cm": 25.1,
+      "spine_thickness_cm": 3.6,
+      "id_confidence": 1.0,
+      "replacement_cost": {
+        "amount": 11.37,
+        "currency": "GBP",
+        "source": "serpapi uk: median of 7 matching new fixed-price listings (Atonement mcewan)",
+        "url": "https://www.google.com/search?tbm=shop&q=Atonement+mcewan&gl=uk",
+        "retrieved_at": "2026-12-13T15:23:16+00:00",
+        "n_listings": 7,
+        "range_p25_p75": [
+          10.05,
+          12.53
+        ],
+        "listing_urls": [
+          "https://www.google.com/search?ibp=oshop&q=Atonement mcewan&prds=catalogid:4970658204088833005,productid:13028114380765355783,headlineOfferDocid:8593769259349711508,imageDocid:6941182468484644447,rds:PC_4737759218412700634|PROD_PC_4737759218412700634,gpcid:4737759218412700634,mid:6425955,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Atonement mcewan&prds=productid:5633004624329232419,headlineOfferDocid:5633004624329232419,imageDocid:15584037541536465800,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Atonement mcewan&prds=catalogid:14686031756464749884,productid:16754557616727958450,headlineOfferDocid:9324769570924144009,imageDocid:9597181181143035194,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Atonement mcewan&prds=catalogid:4970658204088833005,productid:13028114380765355783,headlineOfferDocid:8189970033284413427,imageDocid:6941182468484644447,rds:PC_4737759218412700634|PROD_PC_4737759218412700634,gpcid:4737759218412700634,mid:6425955,pvt:hg&hl=en&gl=uk&udm=28",
+          "https://www.google.com/search?ibp=oshop&q=Atonement mcewan&prds=productid:13432193912592939577,headlineOfferDocid:13432193912592939577,imageDocid:2376549934919822401,pvt:hg&hl=en&gl=uk&udm=28"
+        ],
+        "converted": false
+      },
+      "used_value": {
+        "amount": 3.67,
+        "currency": "GBP",
+        "source": "ebay (via SerpAPI) EBAY_GB: median of 47 matching used fixed-price listings (Atonement mcewan)",
+        "url": "https://www.ebay.co.uk/sch/i.html?_nkw=Atonement+mcewan&LH_BIN=1&LH_ItemCondition=3000%7C4000%7C5000%7C6000&_ipg=60",
+        "retrieved_at": "2026-12-13T15:23:17+00:00",
+        "n_listings": 47,
+        "range_p25_p75": [
+          3.43,
+          3.99
+        ],
+        "listing_urls": [
+          "https://www.ebay.co.uk/itm/291656091311?_skw=Atonement+mcewan&itmmeta=01M9R00JWTB2W6Q7K81K86QAW1&hash=item43e80ec6af%3Ag%3AewUAAOSwT%7E9WkLNG&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2BL--atsSWdfwdCoQUvkjaI7lvocqNV1T1Fo8pid0OPXUQr8GxKIMZK6xvy5ajhCJ%2F7dJ%2BJ73ygtoxwH9PHIKoVJXO%2BlkPAKaAbXErdtZjGPWADgcE0AlKgEOgximMRDtTW1lE0%2FEa0b%2BoTld4m8SCVq7cDF02DRqpSYfgNnXPPJTT69BWTJFt%2FqrPADjq1UYjw0%2FxcvmAPzrPZi5OIbhzN7bUyHGh5RfUXcrvS2PbI%2FzrMpXiFAQGFL6jl2cqUOalZV1U3aiog0fABHFD%2FJPh9f4rmaz8BvOUZgvBPnGU5%2FA%3D%3D%7Ctkp%3ABk9SR-CugoDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/293455242813?_skw=Atonement+mcewan&itmmeta=01M9R00JWTYT60RJH52B00WE8Y&hash=item44534ba63d%3Ag%3ARakAAeSwA6tozBEy&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde9A1y71onFwwHLEjJL%2FchMeCZZyEAwE42YXtBGbnwq7pgK%2BwPDRPCr8LPNItqRLhbMhjcOrgJxL5mOKK6JqEc5ABc8iWF0tFI3n4ugL6sWqHSQAqAMlPUvQOnSYVOWze32e1mvGfd9BT0DZ9LaNHdsPpkdTaDEMlT4Hf0hLayMkJSHSM41Ng66AFgqWp7TSMiXI7eQ8oureh0%2FtzOLweG3Ph9drYqHIe3TlLIqzgov%2FzPeqCjDwn06RKUg42W7SrpxTqghOvGpnOBDipWf0BJsLfLpp%2FuF2kWpaUoJ5QQ4ORg%3D%3D%7Ctkp%3ABFBM4K6CgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/332743944116?_skw=Atonement+mcewan&itmmeta=01M9R00JWTKS5YD118T6ASF28Y&hash=item4d7915a7b4%3Ag%3AW2QAAOSwk1NbYudu&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde8fDyGKj6o9gL3oM50BxHB1HrqjCif5gxb110YM0wPacIBs3lyt0QYvN5rEbLVqGZhZIBXjfMVo%2BB01lDijzqUG8fHZzCj5i4qoiT%2FKd0TTJqlwJWCkzdDfHkRNr88Th0sBzVCVKaIOpGUA%2BvHDqUzoua1RrIq8zlNtJVy4sR%2Bm55D3f0zsZSrurOMgKBt3kmNGhFg6XqkTDPkHY%2B8ckTE6SBkJRbG6%2Flr9tVg9HF9XUXkRyOoqmwIUICaEm%2BvkhuNY983WZcqSxXqKJe1U%2BaE%2FKzP4FInSPpiYz6uPgOxLBw%3D%3D%7Ctkp%3ABFBM4K6CgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/304368394703?_skw=Atonement+mcewan&itmmeta=01M9R00JWT7MFVKSBC408ZGEWD&hash=item46ddc521cf%3Ag%3A74EAAOSwh2liFOHs&itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2BkWSzqWK7vZv8a%2BGuXwo66UNHVRot0%2F7HqPYCYsy8%2Bcjg8Mw%2FKi5LlDR1f8ekVoPeH9uKkGiQJxRNBLZOGO2GD7HQR2i%2BVQZMe%2B8Xd07OLyOVWOVTs0JupRnhOMC%2B%2F2rmjYFEUdOuFUJkXfa7bDwFNTDw6L%2F4RfgUsIo6bwJU5wVufdoNxkN8rvrP3ObaoqYUfl8rDdlXamY6INsZhsrK5PpiSuFImog45q%2BfuE9zzuI5By9PbG1oWX9lFk9LBOrZgSkLe65jenNZpq0jzITmiX78gWnWYQSGMOLowKNjzrQ%3D%3D%7Ctkp%3ABFBM4q6CgM5o&LH_ItemCondition=3000%7C4000%7C5000%7C6000",
+          "https://www.ebay.co.uk/itm/141419423775?_skw=Atonement+mcewan&itmmeta=01M9R00JWTSB94N64TQT15RR6S&hash=item20ed41281f%3Ag%3AfeMAAeSwfntpMqu5&itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde%2BGD6%2BvGFxizy0434uU%2FUyVOb%2FAjU6Ml%2BOBqFs9T9ip%2BoSZVjhtoXmuivqhSHfUcy8hX%2FUei0miHVHZBUTPoI6%2B0Mc9u2JiIukf%2FWEiTRfM%2BP82xUnQkzNy%2BPy0s%2BT%2Fot9BoA%2BnqgD%2FxkhTOnI7bWoqq3xYA9ypzFVJlFfKwTTWoYLUMzcdrCrWvTbT2zELMVxYRx4DRL4ZYH5dtaX37o6ds%2BT7iJjolAE1r8MWXFokzx2F%2BbM%2Fd5vooZdAajbyU7Q%3D%7Ctkp%3ABk9SR-KugoDOaA&LH_ItemCondition=3000%7C4000%7C5000%7C6000"
+        ],
+        "condition_assumed": "Used, good (eBay conditions Used/Very Good/Good/Acceptable); asking price, postage excluded",
+        "converted": false
+      },
+      "orientation": "upright",
+      "spine_text_read": {
+        "title": "ATONEMENT",
+        "author": "IAN MCEWAN",
+        "publisher": "",
+        "other": "",
+        "legibility": "clear",
+        "second_read": false
+      },
+      "catalog": {
+        "source": "google_books",
+        "url": "https://books.google.com/books/about/Atonement.html?hl=&id=pX6lBs7Q0MEC",
+        "first_published": 2001,
+        "edition_resolved": false
+      },
+      "possible_match_for_reviewer": "",
+      "dimension_method": "format",
+      "dimension_confidence": 0.32,
+      "scale": {
+        "px_per_cm": 28.042,
+        "method": "format",
+        "anchors": 6,
+        "spread": 0.03,
+        "confidence": 0.32
+      },
+      "frame_box_px": [
+        660,
+        179,
+        762,
+        882
+      ],
+      "observations": [
+        "frames/00000_0000.00.jpg#t=0.00"
+      ],
+      "appraisal_reasons": [],
+      "policyholder_notes": [],
+      "crop": "crops/B006.jpg"
+    }
+  ],
+  "items": [],
+  "totals": {
+    "book_count": 6,
+    "books_identified": 6,
+    "books_unidentified": 0,
+    "shelf_run_m": 0.2,
+    "books_replacement_cost": 74.78,
+    "books_used_value": 35.33,
+    "items_replacement_cost_low": 0,
+    "items_replacement_cost_high": 0,
+    "excluded_from_totals": 0,
+    "currency": "GBP",
+    "books_needs_appraisal": 0,
+    "books_with_replacement_price": 6,
+    "books_with_used_price": 6,
+    "items_count": 0,
+    "items_needs_appraisal": 0,
+    "excluded_line_ids": [],
+    "books_excluded_by_policyholder": 0,
+    "shelf_run_note": "sum of measured spine thickness for upright/leaning books plus the longest spine of each flat stack; 0 book(s) without dimensions are not included",
+    "appraisal_threshold_local": null
+  },
+  "review_queue": [
+    {
+      "ref_id": "B001",
+      "reason": "dimensions use the standard-format scale (no marker or catalogue anchor in frame), roughly +/-15-20%"
+    },
+    {
+      "ref_id": "B002",
+      "reason": "dimensions use the standard-format scale (no marker or catalogue anchor in frame), roughly +/-15-20%"
+    },
+    {
+      "ref_id": "B003",
+      "reason": "dimensions use the standard-format scale (no marker or catalogue anchor in frame), roughly +/-15-20%"
+    },
+    {
+      "ref_id": "B004",
+      "reason": "dimensions use the standard-format scale (no marker or catalogue anchor in frame), roughly +/-15-20%"
+    },
+    {
+      "ref_id": "B005",
+      "reason": "dimensions use the standard-format scale (no marker or catalogue anchor in frame), roughly +/-15-20%"
+    },
+    {
+      "ref_id": "B006",
+      "reason": "dimensions use the standard-format scale (no marker or catalogue anchor in frame), roughly +/-15-20%"
+    },
+    {
+      "ref_id": "room",
+      "reason": "room could not be measured: no wall could be measured"
+    },
+    {
+      "ref_id": "sweep",
+      "reason": "country/currency was not confirmed by the policyholder during the sweep"
+    }
+  ],
+  "excluded_books": [],
+  "corrections": [],
+  "metrics": {
+    "latency_by_stage": {
+      "quality": {
+        "calls": 1,
+        "total_s": 0.03,
+        "p50_s": 0.03,
+        "max_s": 0.03
+      },
+      "features": {
+        "calls": 1,
+        "total_s": 0.05,
+        "p50_s": 0.05,
+        "max_s": 0.05
+      },
+      "vision.frame": {
+        "calls": 1,
+        "total_s": 7.08,
+        "p50_s": 7.08,
+        "max_s": 7.08
+      },
+      "tracking": {
+        "calls": 1,
+        "total_s": 0.0,
+        "p50_s": 0.0,
+        "max_s": 0.0
+      },
+      "identify.catalog_search": {
+        "calls": 6,
+        "total_s": 8.5,
+        "p50_s": 1.54,
+        "max_s": 1.59
+      },
+      "finalize.drain_frames": {
+        "calls": 1,
+        "total_s": 9.03,
+        "p50_s": 9.03,
+        "max_s": 9.03
+      },
+      "finalize.drain_identify": {
+        "calls": 1,
+        "total_s": 0.0,
+        "p50_s": 0.0,
+        "max_s": 0.0
+      },
+      "finalize.measure": {
+        "calls": 1,
+        "total_s": 0.0,
+        "p50_s": 0.0,
+        "max_s": 0.0
+      },
+      "pricing.book": {
+        "calls": 6,
+        "total_s": 16.85,
+        "p50_s": 3.36,
+        "max_s": 3.77
+      },
+      "finalize.price_books": {
+        "calls": 1,
+        "total_s": 3.77,
+        "p50_s": 3.77,
+        "max_s": 3.77
+      },
+      "finalize.price_items": {
+        "calls": 1,
+        "total_s": 0.0,
+        "p50_s": 0.0,
+        "max_s": 0.0
+      },
+      "finalize.assemble": {
+        "calls": 1,
+        "total_s": 0.01,
+        "p50_s": 0.01,
+        "max_s": 0.01
+      }
+    },
+    "time_to_packet_s": 14.6,
+    "tokens_in": {
+      "vision": 2626
+    },
+    "tokens_out": {
+      "vision": 850
+    },
+    "model_calls": {
+      "gemini-3.8-flash": 1
+    },
+    "api_calls": {
+      "google_books": 6,
+      "open_library": 6,
+      "frankfurter": 1,
+      "serpapi": 12
+    },
+    "cost_usd": 0.0,
+    "cost_unpriced_buckets": [
+      "vision"
+    ],
+    "cost_note": "Token prices come from COST_* settings. Buckets listed as unpriced had no configured rate, so their tokens are counted but not costed."
+  }
+}
